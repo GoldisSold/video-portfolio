@@ -21,14 +21,14 @@ export default function ContactSection() {
       </motion.div>
 
       <motion.a
-        href="mailto:umerh0025@gmail.com"
+        href="mailto:info@goldrenders.com"
         initial={{ opacity: 0, y: 28 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.9, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 mt-6 block w-fit max-w-full break-words text-[clamp(28px,6.8vw,132px)] font-black leading-[0.9] tracking-[-0.085em] text-[#f2f0ea] transition-colors duration-300 hover:text-white/75 sm:mt-16"
       >
-        umerh0025@gmail.com
+        info@goldrenders.com
       </motion.a>
 
     </section>

@@ -75,9 +75,9 @@ export default function ContactPage() {
           </div>
 
           <div className="mt-8 grid max-w-[560px] gap-4 border-t border-white/15 pt-5 sm:grid-cols-2">
-            <a href="mailto:umerh0025@gmail.com" className="group">
+            <a href="mailto:info@goldrenders.com" className="group">
               <span className="block font-mono text-[9px] uppercase tracking-[0.13em] text-white/45">Email</span>
-              <span className="mt-1 block text-sm transition-colors group-hover:text-white/70">umerh0025@gmail.com</span>
+              <span className="mt-1 block text-sm transition-colors group-hover:text-white/70">info@goldrenders.com</span>
             </a>
             <a href="https://wa.me/923332398655" target="_blank" rel="noreferrer" className="group">
               <span className="block font-mono text-[9px] uppercase tracking-[0.13em] text-white/45">WhatsApp</span>
